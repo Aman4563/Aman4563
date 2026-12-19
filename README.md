@@ -27,10 +27,7 @@ Claude Code, MCP and Python.
 | --- | --- | --- |
 | [**FinResearch**](https://github.com/Aman4563/finresearch) | Local-first investment research for Indian markets. Multi-agent Claude reports on IPOs, stocks, mutual funds and bonds must cite the exact page and line behind every claim, while Python (not the model) does the arithmetic and checks every quote. Live NSE/BSE/AMFI data, portfolio P&L, XIRR and capital-gains tax. | Python 3.12, FastAPI, Next.js, Claude agents, MCP |
 | [**Lumen AI Notes**](https://github.com/Aman4563/lumen-ai-notes) | A from-scratch AI/ML curriculum (23 parts, 143 lectures) and an iPhone-first offline study app with a private local AI tutor, FSRS spaced repetition, narration and whiteboards. | React 19, Vite PWA, Ollama, WebLLM |
-| [**Trinity**](https://github.com/Aman4563/stellar-trinity) | Three adversarial agents that write, audit and track the difficulty of AI evaluation tasks, so benchmarks stay hard for frontier models. | Python, LLM agents |
 | [**AI Chatbot**](https://github.com/Aman4563/chatbot) | Multi-modal chatbot with streaming replies (SSE) that reads images, PDF, Word, CSV and JSON files, with Gemini vision. | FastAPI, React, TypeScript, Redux Toolkit |
-| [**PLhub**](https://github.com/Aman4563/plhub-fix) | Movie and TV discovery app on the TMDB API: search, details, cast pages, reviews and favourites, with Google sign-in. | React, Redux, Express, MongoDB, Vercel |
-| [**House price prediction**](https://github.com/Aman4563/Minor-Project) | Bengaluru house price model (Ridge regression) served from a Flask web app with user accounts. | Python, scikit-learn, Flask |
 
 Other work: an LLM evaluation framework with per-call cost tracking and comparison dashboards, a
 voice-enabled conversational agent (ElevenLabs, Twilio, vector search), and an image-to-3D pipeline
@@ -43,7 +40,7 @@ voice-enabled conversational agent (ElevenLabs, Twilio, vector search), and an i
   subagents, MCP); LangChain, LiteLLM, OpenHands, Harbor
 - **ML and data:** RLHF, RLVR, embeddings, vector search, RAG, Pandas, NumPy, scikit-learn, PySpark, Matplotlib
 - **Cloud and DevOps:** AWS (S3, EC2, ECR), Azure, Docker, Linux, GitHub Actions
-- **Web:** FastAPI, Flask, Next.js, React, Node.js/Express, MongoDB
+- **Web:** FastAPI, Next.js, React, TypeScript, Node.js
 
 ### Open-source contributions
 

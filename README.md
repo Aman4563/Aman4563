@@ -1,60 +1,95 @@
-## Hi, I'm Aman Yadav
+# Aman Yadav
 
-**AI Research Engineer** based in Indore, India. I build evaluation harnesses, long-horizon agent
-benchmarks and RL environments for frontier LLMs, and I ship agentic AI products end to end with
-Claude Code, MCP and Python.
+**AI Research Engineer: LLM Evaluation & Benchmarking, Long-Horizon Agent Benchmarks, RL Environments & Verifiers (RLVR), Agentic AI, Conversational & Voice AI**
 
-> **Open to new roles** in AI research engineering, LLM evaluation, agent infrastructure and applied AI.
-> Email: [amanyadavmhow2@gmail.com](mailto:amanyadavmhow2@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-aman4563portfolio.netlify.app-111827?style=flat&logo=netlify&logoColor=white)](https://aman4563portfolio.netlify.app)
+[![Email](https://img.shields.io/badge/Email-amanyadavmhow2%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:amanyadavmhow2@gmail.com)
+[![Location](https://img.shields.io/badge/Location-Indore%2C%20India-1F2937?style=flat)](#)
+[![Open to work](https://img.shields.io/badge/Open%20to-new%20roles-16A34A?style=flat)](mailto:amanyadavmhow2@gmail.com)
 
-### What I work on
+AI Research Engineer at **Ethara AI** building evaluation harnesses for frontier models (GPT, Gemini, Claude),
+long-horizon software-engineering benchmarks from real merged pull requests, and RL environments whose
+verifiers hold up against reward hacking. I also ship local-first agentic AI products end to end with
+Claude Code, MCP, Python and TypeScript.
 
-- **LLM evaluation and benchmarking.** Custom harnesses that measure the reasoning, planning and tool use of
-  GPT, Gemini and Claude models on long-horizon tasks, scored on Pass@K, accuracy, latency and cost per call.
-- **Agent benchmarks from real code.** Multi-issue software-engineering tasks built from real merged pull
-  requests, with reproducible environments, graded tests and recorded agent trajectories, scored on outcome,
-  process and hard-check gates.
-- **RL environments and verifiers (RLVR).** Continuous rewards and graders hardened against reward hacking
-  with hidden tests and sandboxed execution.
-- **Cost and throughput.** Automated an evaluation workflow that cut manual effort by 98%, cut Docker image
-  build times by more than half, and found model configurations that cut API cost by 30% at the same accuracy.
-- **Conversational and voice AI.** Voice and SMS agents on ElevenLabs and Twilio, grounded with embedding
-  search and retrieval.
+---
 
-### Featured projects
+### Core Focus
 
-| Project | What it does | Built with |
-| --- | --- | --- |
-| [**FinResearch**](https://github.com/Aman4563/finresearch) | Local-first investment research for Indian markets. Multi-agent Claude reports on IPOs, stocks, mutual funds and bonds must cite the exact page and line behind every claim, while Python (not the model) does the arithmetic and checks every quote. Live NSE/BSE/AMFI data, portfolio P&L, XIRR and capital-gains tax. | Python 3.12, FastAPI, Next.js, Claude agents, MCP |
-| [**Lumen AI Notes**](https://github.com/Aman4563/lumen-ai-notes) | A from-scratch AI/ML curriculum (23 parts, 143 lectures) and an iPhone-first offline study app with a private local AI tutor, FSRS spaced repetition, narration and whiteboards. | React 19, Vite PWA, Ollama, WebLLM |
-| [**AI Chatbot**](https://github.com/Aman4563/chatbot) | Multi-modal chatbot with streaming replies (SSE) that reads images, PDF, Word, CSV and JSON files, with Gemini vision. | FastAPI, React, TypeScript, Redux Toolkit |
+- **LLM Evaluation & Benchmarking:** custom harnesses that score reasoning, planning and tool use on
+  long-horizon tasks by Pass@K, accuracy, latency and cost per call. Configuration sweeps over temperature,
+  sampling and reasoning effort found setups that cut API cost by **30% at the same accuracy**.
+- **Long-Horizon Agent Benchmarks:** multi-issue software-engineering tasks built from real merged PRs, with
+  reproducible Docker environments, graded tests and recorded agent trajectories, scored on outcome, process
+  and hard-check gates.
+- **RL Environments & Verifiers (RLVR):** continuous rewards and graders hardened against reward hacking with
+  hidden tests and sandboxed execution; RLHF rubrics for instruction following, truthfulness and completeness.
+- **Agentic AI Engineering:** multi-agent pipelines with planners, adversarial verifiers and cited evidence;
+  Claude Code skills, hooks, subagents and MCP servers; failure-mode analysis of multi-step agent workflows.
+- **Conversational & Voice AI:** voice and SMS agents on ElevenLabs and Twilio, grounded with embeddings,
+  vector search and retrieval.
+- **Evaluation Infrastructure & Cost:** automated an LLM-evaluation workflow that cut manual effort by **98%**,
+  cut Docker image build times by **more than 50%**, and ran reproducible runs on AWS (S3, EC2, ECR) and Azure.
 
-Other work: an LLM evaluation framework with per-call cost tracking and comparison dashboards, a
-voice-enabled conversational agent (ElevenLabs, Twilio, vector search), and an image-to-3D pipeline
-(TensorFlow, OpenCV, TripoSR).
+---
 
-### Tech
+### Open-Source Portfolio
 
-- **Languages:** Python, SQL, TypeScript/JavaScript, C++, Bash
-- **LLMs and agents:** OpenAI, Azure OpenAI, Anthropic Claude and Gemini APIs; Claude Code (skills, hooks,
-  subagents, MCP); LangChain, LiteLLM, OpenHands, Harbor
-- **ML and data:** RLHF, RLVR, embeddings, vector search, RAG, Pandas, NumPy, scikit-learn, PySpark, Matplotlib
-- **Cloud and DevOps:** AWS (S3, EC2, ECR), Azure, Docker, Linux, GitHub Actions
-- **Web:** FastAPI, Next.js, React, TypeScript, Node.js
+#### Agentic AI Applications
 
-### Open-source contributions
+| Repository | Description | Highlights | Stack |
+|---|---|---|---|
+| **[finresearch](https://github.com/Aman4563/finresearch)** | Local-first investment research for Indian markets. Multi-agent Claude reports on IPOs, stocks, mutual funds and bonds must cite the exact page and line behind every claim; Python, not the model, does the arithmetic and checks every quote before publishing. Live NSE/BSE/AMFI data, portfolio P&L, XIRR and capital-gains tax. | 255 merged PRs, 18 releases, CI | Python 3.12, FastAPI, Next.js, Claude agents, MCP |
+| **[lumen-ai-notes](https://github.com/Aman4563/lumen-ai-notes)** | From-scratch AI/ML curriculum (23 parts, 143 lectures) plus an iPhone-first offline study app: grounded local AI tutor, FSRS spaced repetition, narration, annotations and whiteboards. | 81 merged PRs, works offline, CI | React 19, Vite PWA, Ollama, WebLLM, RAG |
+| **[chatbot](https://github.com/Aman4563/chatbot)** | Multi-modal chatbot with streaming replies (SSE) that reads images, PDF, Word, CSV and JSON files, with Gemini vision for captioning and object detection. | Streaming UI, document analysis | FastAPI, React, TypeScript, Redux Toolkit, Gemini |
+
+#### Industry & Research Work
+
+| Project | Description | Stack |
+|---|---|---|
+| **LLM Evaluation & Benchmarking Framework** | End-to-end framework for evaluating frontier LLMs on multi-step reasoning: automated Pass@K, accuracy and latency metrics, per-call cost tracking and comparison dashboards with configurable model parameters. | Python, OpenAI, Azure OpenAI, Pass@K |
+| **Long-Horizon SWE Benchmarks** | Multi-issue tasks mined from real merged pull requests with reproducible environments, graded tests and recorded agent trajectories, scored on outcome, process and hard-check gates. | Python, Docker, Harbor, OpenHands |
+| **RLVR Environments & Verifiers** | RL environments with continuous rewards and graders hardened against reward hacking (hidden tests, sandboxed execution). | Python, Docker, Verifiers, RLVR |
+| **Conversational Voice AI Agent** | Voice-enabled assistant: ElevenLabs text-to-speech, Twilio telephony and SMS, OpenAI embeddings with vector search for context-aware retrieval; documents on S3, deployed on EC2. | Python, ElevenLabs, Twilio, Vector Search, AWS |
+| **Image to 3D Model Generation** | Automated pipeline that turns 2D images into 3D models with image processing, pose estimation and 3D reconstruction; improved reconstruction accuracy by 25%. | TensorFlow, OpenCV, TripoSR |
+
+---
+
+### Technical Stack
+
+| Domain | Technologies |
+|---|---|
+| **Languages** | Python, TypeScript, JavaScript, C++, SQL, Bash |
+| **AI / ML & Deep Learning** | PyTorch, TensorFlow, Keras, scikit-learn, XGBoost, LightGBM, Prophet, ARIMA, Holt-Winters, PySpark, NumPy, Pandas |
+| **LLM Training, Evaluation & Agents** | LoRA/QLoRA, PEFT, TRL, GRPO, DPO, RLHF, RLVR, Pass@K evals, LangGraph, LangChain, LangSmith, LiteLLM, RAG, CrewAI, AutoGen, OpenHands, Harbor, Claude Code, MCP |
+| **Model APIs** | Anthropic Claude, OpenAI GPT, Azure OpenAI, Google Gemini |
+| **NLP & Computer Vision** | BERT, FinBERT, DistilBERT, Transformers, YOLO, OpenCV, Grounding DINO, SAM, CLIP, vLLM, OCR, TF-IDF |
+| **Voice AI & Real-Time** | LiveKit, ElevenLabs, Twilio, ASR, TTS, WebRTC, Amazon Connect, WebSockets, Streaming Pipelines |
+| **Cloud, Inference & DevOps** | AWS (SageMaker, Lambda, EC2, S3, ECR, Bedrock), GCP, Azure AI Foundry, FastAPI, Next.js, React, Docker, ONNX, TensorRT, Apache Kafka, Apache Spark, GitHub Actions CI/CD |
+| **Databases & Vector Search** | Qdrant, OpenSearch, PostgreSQL, MongoDB, Elasticsearch, Redis, Firebase |
+
+---
+
+### Open-Source Contributions
 
 <!-- OSS-CONTRIBUTIONS:START -->
 _Merged fixes to open-source projects will be listed here._
 <!-- OSS-CONTRIBUTIONS:END -->
 
+---
+
 ### Experience
 
 **Ethara AI** (Green Rider Technology LLP), Feb 2024 to present
-- AI Research Engineer, Apr 2025 to present
-- Software Engineer, AI/ML, Feb 2024 to Mar 2025
 
-### Education and certifications
+- **AI Research Engineer** (Apr 2025 to present): evaluation pipelines and harnesses for frontier models,
+  long-horizon SWE benchmarks from merged PRs, RLVR environments and verifiers, Pass@K and cost-performance
+  analysis, and turning recent research papers into evaluation-harness designs.
+- **Software Engineer, AI/ML** (Feb 2024 to Mar 2025): reproducible Python evaluation frameworks on AWS,
+  failure-mode analysis of agentic workflows, ElevenLabs and Twilio voice/SMS agents, Odoo backend services,
+  and prompt strategies (few-shot, chain-of-thought, RAG) that improved accuracy and cut token usage.
 
-- B.Tech, Computer Science and Engineering, Medi-Caps University, Indore (2020 to 2024), CGPA 8.97/10
-- AWS Academy Graduate: Cloud Foundations (May 2023) and Cloud Architecting (Jul 2023)
+### Education & Certifications
+
+- **B.Tech, Computer Science & Engineering**, Medi-Caps University, Indore (2020 to 2024), CGPA 8.97/10
+- **AWS Academy Graduate**: Cloud Foundations (May 2023) and Cloud Architecting (Jul 2023)

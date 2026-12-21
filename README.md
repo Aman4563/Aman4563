@@ -73,7 +73,11 @@ Claude Code, MCP, Python and TypeScript.
 ### Open-Source Contributions
 
 <!-- OSS-CONTRIBUTIONS:START -->
-_Merged fixes to open-source projects will be listed here._
+**1 merged pull requests across 1 open-source projects.**
+
+| Project | Pull request | Merged |
+|---|---|---|
+| [chunkhound/chunkhound](https://github.com/chunkhound/chunkhound) | [fix(mcp): honor mcp.realtime_indexing=false](https://github.com/chunkhound/chunkhound/pull/707) | 2026-12-21 |
 <!-- OSS-CONTRIBUTIONS:END -->
 
 ---

@@ -73,10 +73,12 @@ MCP, Python and TypeScript.
 ### Open-Source Contributions
 
 <!-- OSS-CONTRIBUTIONS:START -->
-**5 merged pull requests across 4 open-source projects.**
+**7 merged pull requests across 6 open-source projects.**
 
 | Project | Pull request | Merged |
 |---|---|---|
+| [python/typeshed](https://github.com/python/typeshed) | [[zipapp] Return None from get_interpreter when there is no shebang](https://github.com/python/typeshed/pull/17301) | 2026-12-22 |
+| [getkin/kin-openapi](https://github.com/getkin/kin-openapi) | [openapi3filter: decode cookie arrays and objects with the default explode](https://github.com/getkin/kin-openapi/pull/1522) | 2026-12-22 |
 | [chunkhound/chunkhound](https://github.com/chunkhound/chunkhound) | [fix(mcp): read stdio requests larger than 64 KiB on Unix](https://github.com/chunkhound/chunkhound/pull/711) | 2026-12-22 |
 | [honojs/middleware](https://github.com/honojs/middleware) | [fix(swagger-editor): render array, string and object options as valid JavaScript](https://github.com/honojs/middleware/pull/2355) | 2026-12-22 |
 | [ekzhu/datasketch](https://github.com/ekzhu/datasketch) | [Keep LSH Forest keys hidden until index() runs](https://github.com/ekzhu/datasketch/pull/452) | 2026-12-21 |

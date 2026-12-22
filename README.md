@@ -73,10 +73,11 @@ MCP, Python and TypeScript.
 ### Open-Source Contributions
 
 <!-- OSS-CONTRIBUTIONS:START -->
-**7 merged pull requests across 6 open-source projects.**
+**8 merged pull requests across 7 open-source projects.**
 
 | Project | Pull request | Merged |
 |---|---|---|
+| [PyCQA/flake8-bugbear](https://github.com/PyCQA/flake8-bugbear) | [B020: ignore names a comprehension binds in its later for clauses](https://github.com/PyCQA/flake8-bugbear/pull/751) | 2026-12-22 |
 | [python/typeshed](https://github.com/python/typeshed) | [[zipapp] Return None from get_interpreter when there is no shebang](https://github.com/python/typeshed/pull/17301) | 2026-12-22 |
 | [getkin/kin-openapi](https://github.com/getkin/kin-openapi) | [openapi3filter: decode cookie arrays and objects with the default explode](https://github.com/getkin/kin-openapi/pull/1522) | 2026-12-22 |
 | [chunkhound/chunkhound](https://github.com/chunkhound/chunkhound) | [fix(mcp): read stdio requests larger than 64 KiB on Unix](https://github.com/chunkhound/chunkhound/pull/711) | 2026-12-22 |

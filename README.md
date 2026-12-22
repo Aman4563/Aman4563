@@ -73,10 +73,11 @@ MCP, Python and TypeScript.
 ### Open-Source Contributions
 
 <!-- OSS-CONTRIBUTIONS:START -->
-**4 merged pull requests across 4 open-source projects.**
+**5 merged pull requests across 4 open-source projects.**
 
 | Project | Pull request | Merged |
 |---|---|---|
+| [chunkhound/chunkhound](https://github.com/chunkhound/chunkhound) | [fix(mcp): read stdio requests larger than 64 KiB on Unix](https://github.com/chunkhound/chunkhound/pull/711) | 2026-12-22 |
 | [honojs/middleware](https://github.com/honojs/middleware) | [fix(swagger-editor): render array, string and object options as valid JavaScript](https://github.com/honojs/middleware/pull/2355) | 2026-12-22 |
 | [ekzhu/datasketch](https://github.com/ekzhu/datasketch) | [Keep LSH Forest keys hidden until index() runs](https://github.com/ekzhu/datasketch/pull/452) | 2026-12-21 |
 | [msoedov/agentic_security](https://github.com/msoedov/agentic_security) | [fix(ci): compute the failure rate the same way as scan](https://github.com/msoedov/agentic_security/pull/533) | 2026-12-21 |

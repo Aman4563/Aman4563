@@ -73,10 +73,11 @@ MCP, Python and TypeScript.
 ### Open-Source Contributions
 
 <!-- OSS-CONTRIBUTIONS:START -->
-**11 merged pull requests across 10 open-source projects.**
+**12 merged pull requests across 10 open-source projects.**
 
 | Project | Pull request | Merged |
 |---|---|---|
+| [honojs/middleware](https://github.com/honojs/middleware) | [fix(swagger-editor): load the requested version of swagger-editor-dist](https://github.com/honojs/middleware/pull/2354) | 2026-12-23 |
 | [grpc-ecosystem/grpc-gateway](https://github.com/grpc-ecosystem/grpc-gateway) | [fix(openapiv3-merge): reject paths that differ only in parameter names](https://github.com/grpc-ecosystem/grpc-gateway/pull/7890) | 2026-12-23 |
 | [eslint-stylistic/eslint-stylistic](https://github.com/eslint-stylistic/eslint-stylistic) | [fix(type-annotation-spacing): keep parentheses and comments after the colon](https://github.com/eslint-stylistic/eslint-stylistic/pull/1388) | 2026-12-23 |
 | [python-poetry/tomlkit](https://github.com/python-poetry/tomlkit) | [Start a value appended after a trailing array comment on a new line](https://github.com/python-poetry/tomlkit/pull/755) | 2026-12-22 |

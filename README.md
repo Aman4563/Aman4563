@@ -73,10 +73,13 @@ MCP, Python and TypeScript.
 ### Open-Source Contributions
 
 <!-- OSS-CONTRIBUTIONS:START -->
-**8 merged pull requests across 7 open-source projects.**
+**11 merged pull requests across 10 open-source projects.**
 
 | Project | Pull request | Merged |
 |---|---|---|
+| [grpc-ecosystem/grpc-gateway](https://github.com/grpc-ecosystem/grpc-gateway) | [fix(openapiv3-merge): reject paths that differ only in parameter names](https://github.com/grpc-ecosystem/grpc-gateway/pull/7890) | 2026-12-23 |
+| [eslint-stylistic/eslint-stylistic](https://github.com/eslint-stylistic/eslint-stylistic) | [fix(type-annotation-spacing): keep parentheses and comments after the colon](https://github.com/eslint-stylistic/eslint-stylistic/pull/1388) | 2026-12-23 |
+| [python-poetry/tomlkit](https://github.com/python-poetry/tomlkit) | [Start a value appended after a trailing array comment on a new line](https://github.com/python-poetry/tomlkit/pull/755) | 2026-12-22 |
 | [PyCQA/flake8-bugbear](https://github.com/PyCQA/flake8-bugbear) | [B020: ignore names a comprehension binds in its later for clauses](https://github.com/PyCQA/flake8-bugbear/pull/751) | 2026-12-22 |
 | [python/typeshed](https://github.com/python/typeshed) | [[zipapp] Return None from get_interpreter when there is no shebang](https://github.com/python/typeshed/pull/17301) | 2026-12-22 |
 | [getkin/kin-openapi](https://github.com/getkin/kin-openapi) | [openapi3filter: decode cookie arrays and objects with the default explode](https://github.com/getkin/kin-openapi/pull/1522) | 2026-12-22 |

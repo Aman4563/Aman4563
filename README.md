@@ -2,7 +2,7 @@
 
 **AI Research Engineer: LLM Evaluation & Benchmarking, Long-Horizon Agent Benchmarks, RL Environments & Verifiers (RLVR), Agentic AI, Conversational & Voice AI**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-aman4563portfolio.netlify.app-111827?style=flat&logo=netlify&logoColor=white)](https://aman4563portfolio.netlify.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-aman--yadav--ai.vercel.app-111827?style=flat&logo=vercel&logoColor=white)](https://aman-yadav-ai.vercel.app)
 [![Email](https://img.shields.io/badge/Email-amanyadavmhow2%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:amanyadavmhow2@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-aman4563-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aman4563)
 [![Location](https://img.shields.io/badge/Location-Gurugram%2C%20India-1F2937?style=flat)](#)

@@ -73,10 +73,11 @@ MCP, Python and TypeScript.
 ### Open-Source Contributions
 
 <!-- OSS-CONTRIBUTIONS:START -->
-**14 merged pull requests across 10 open-source projects.**
+**15 merged pull requests across 10 open-source projects.**
 
 | Project | Pull request | Merged |
 |---|---|---|
+| [grpc-ecosystem/grpc-gateway](https://github.com/grpc-ecosystem/grpc-gateway) | [fix(openapiv2): don't require the replaced fields of google.protobuf.Any](https://github.com/grpc-ecosystem/grpc-gateway/pull/7907) | 2026-12-25 |
 | [msoedov/agentic_security](https://github.com/msoedov/agentic_security) | [fix(fuzzer): report a budget stop instead of passing a partial scan](https://github.com/msoedov/agentic_security/pull/567) | 2026-12-24 |
 | [PyCQA/flake8-bugbear](https://github.com/PyCQA/flake8-bugbear) | [B020: apply a lambda's parameters to its body only](https://github.com/PyCQA/flake8-bugbear/pull/765) | 2026-12-23 |
 | [honojs/middleware](https://github.com/honojs/middleware) | [fix(swagger-editor): load the requested version of swagger-editor-dist](https://github.com/honojs/middleware/pull/2354) | 2026-12-23 |

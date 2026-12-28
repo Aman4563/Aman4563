@@ -1,76 +1,75 @@
 # Aman Yadav
 
-**AI Research Engineer: LLM Evaluation & Benchmarking, Long-Horizon Agent Benchmarks, RL Environments & Verifiers (RLVR), Agentic AI, Conversational & Voice AI**
+**AI Research Engineer. I test what AI agents can really do, and build graders that are hard to cheat.**
 
+At **Ethara AI** I build evaluation harnesses for frontier models, long-horizon software-engineering benchmarks from
+real merged pull requests, and RL environments whose verifiers hold up against reward hacking. My own projects are
+below, and so are fixes merged into typeshed, ragflow, grpc-gateway and others.
+
+[![Open to work](https://img.shields.io/badge/Open%20to-new%20roles-16A34A?style=flat)](mailto:amanyadavmhow2@gmail.com)
 [![Portfolio](https://img.shields.io/badge/Portfolio-aman--yadav--ai.vercel.app-111827?style=flat&logo=vercel&logoColor=white)](https://aman-yadav-ai.vercel.app)
 [![Email](https://img.shields.io/badge/Email-amanyadavmhow2%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:amanyadavmhow2@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-aman4563-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aman4563)
-[![Location](https://img.shields.io/badge/Location-Gurugram%2C%20India-1F2937?style=flat)](#)
-[![Open to work](https://img.shields.io/badge/Open%20to-new%20roles-16A34A?style=flat)](mailto:amanyadavmhow2@gmail.com)
+[![Location](https://img.shields.io/badge/Location-Gurugram%2C%20India-1F2937?style=flat)](https://aman-yadav-ai.vercel.app)
 
-AI Research Engineer at **Ethara AI** building evaluation harnesses for frontier models,
-long-horizon software-engineering benchmarks from real merged pull requests, and RL environments whose
-verifiers hold up against reward hacking. I also ship local-first agentic AI products end to end with
-MCP, Python and TypeScript.
+## Things I built
 
----
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### Core Focus
+<a href="https://github.com/Aman4563/finresearch"><img src="images/finresearch.gif" alt="The options strategy builder in finresearch: profit and loss follow as the expiry price moves"></a>
 
-- **LLM Evaluation & Benchmarking:** custom harnesses that score reasoning, planning and tool use on
-  long-horizon tasks by Pass@K, accuracy, latency and cost per call. Configuration sweeps over temperature,
-  sampling and reasoning effort found setups that cut API cost by **30% at the same accuracy**.
-- **Long-Horizon Agent Benchmarks:** multi-issue software-engineering tasks built from real merged PRs, with
-  reproducible Docker environments, graded tests and recorded agent trajectories, scored on outcome, process
-  and hard-check gates.
-- **RL Environments & Verifiers (RLVR):** continuous rewards and graders hardened against reward hacking with
-  hidden tests and sandboxed execution; RLHF rubrics for instruction following, truthfulness and completeness.
-- **Agentic AI Engineering:** multi-agent pipelines with planners, adversarial verifiers and cited evidence;
-  agent skills, hooks, subagents and MCP servers; failure-mode analysis of multi-step agent workflows.
-- **Conversational & Voice AI:** voice and SMS agents on ElevenLabs and Twilio, grounded with embeddings,
-  vector search and retrieval.
-- **Evaluation Infrastructure & Cost:** automated an LLM-evaluation workflow that cut manual effort by **98%**,
-  cut Docker image build times by **more than 50%**, and ran reproducible runs on AWS (S3, EC2, ECR) and Azure.
+**[finresearch](https://github.com/Aman4563/finresearch)**: investment research for Indian markets that runs on your
+own machine. AI agents must cite the page and line behind every claim. Python, not the model, does the arithmetic and
+checks every quote. 260+ merged pull requests, 18 releases.
 
----
+`Python` `FastAPI` `Next.js` `Postgres` `MCP`
 
-### Open-Source Portfolio
+</td>
+<td width="50%" valign="top">
 
-#### Agentic AI Applications
+<a href="https://github.com/Aman4563/lumen-ai-notes"><img src="images/lumen-ai-notes.gif" alt="Lumen: searching the curriculum, opening a chapter and going through it in teaching mode"></a>
 
-| Repository | Description | Highlights | Stack |
-|---|---|---|---|
-| **[finresearch](https://github.com/Aman4563/finresearch)** | Local-first investment research for Indian markets. Multi-agent reports on IPOs, stocks, mutual funds and bonds must cite the exact page and line behind every claim; Python, not the model, does the arithmetic and checks every quote before publishing. Live NSE/BSE/AMFI data, portfolio P&L, XIRR and capital-gains tax. | 255 merged PRs, 18 releases, CI | Python 3.12, FastAPI, Next.js, LLM agents, MCP |
-| **[lumen-ai-notes](https://github.com/Aman4563/lumen-ai-notes)** · [live demo](https://lumen-ai-notes-ashy.vercel.app) | From-scratch AI/ML curriculum (23 parts, 143 lectures) plus an iPhone-first offline study app: grounded local AI tutor, FSRS spaced repetition, narration, annotations and whiteboards. | 81 merged PRs, works offline, CI | React 19, Vite PWA, Ollama, WebLLM, RAG |
-| **[chatbot](https://github.com/Aman4563/chatbot)** | Multi-modal chatbot with streaming replies (SSE) that reads images, PDF, Word, CSV and JSON files, with a vision model for captioning and object detection. | Streaming UI, document analysis | FastAPI, React, TypeScript, Redux Toolkit |
+**[lumen-ai-notes](https://github.com/Aman4563/lumen-ai-notes)** · **[try it live](https://lumen-ai-notes-ashy.vercel.app)**:
+an AI/ML curriculum from scratch, 23 parts and 143 lectures, in a study app that works offline, with a local AI tutor,
+spaced repetition, narration and whiteboards. 90+ merged pull requests.
 
-#### Industry & Research Work
+`React` `Vite PWA` `WebLLM` `RAG`
 
-| Project | Description | Stack |
-|---|---|---|
-| **LLM Evaluation & Benchmarking Framework** | End-to-end framework for evaluating frontier LLMs on multi-step reasoning: automated Pass@K, accuracy and latency metrics, per-call cost tracking and comparison dashboards with configurable model parameters. | Python, Pass@K |
-| **Long-Horizon SWE Benchmarks** | Multi-issue tasks mined from real merged pull requests with reproducible environments, graded tests and recorded agent trajectories, scored on outcome, process and hard-check gates. | Python, Docker, Harbor, OpenHands |
-| **RLVR Environments & Verifiers** | RL environments with continuous rewards and graders hardened against reward hacking (hidden tests, sandboxed execution). | Python, Docker, Verifiers, RLVR |
-| **Conversational Voice AI Agent** | Voice-enabled assistant: ElevenLabs text-to-speech, Twilio telephony and SMS, embeddings with vector search for context-aware retrieval; documents on S3, deployed on EC2. | Python, ElevenLabs, Twilio, Vector Search, AWS |
-| **Image to 3D Model Generation** | Automated pipeline that turns 2D images into 3D models with image processing, pose estimation and 3D reconstruction; improved reconstruction accuracy by 25%. | TensorFlow, OpenCV, TripoSR |
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
----
+<a href="https://github.com/Aman4563/agent-tryout"><picture><source media="(prefers-color-scheme: dark)" srcset="images/agent-tryout-dark.svg"><img src="images/agent-tryout-light.svg" alt="Of 191 merged pull requests, 168 were left out, 16 dropped after a closer check and 7 kept as tasks, 3 of them with weak tests"></picture></a>
 
-### Technical Stack
+**[agent-tryout](https://github.com/Aman4563/agent-tryout)**: which coding agent fits your codebase? It turns a
+repository's own merged pull requests into tasks with hidden tests, and grades each patch in a locked container. In
+development: no agent has been measured yet.
 
-| Domain | Technologies |
-|---|---|
-| **Languages** | Python, TypeScript, JavaScript, C++, SQL, Bash |
-| **AI / ML & Deep Learning** | PyTorch, TensorFlow, Keras, scikit-learn, XGBoost, LightGBM, Prophet, ARIMA, Holt-Winters, PySpark, NumPy, Pandas |
-| **LLM Training, Evaluation & Agents** | LoRA/QLoRA, PEFT, TRL, GRPO, DPO, RLHF, RLVR, Pass@K evals, LangGraph, LangChain, LangSmith, LiteLLM, RAG, CrewAI, AutoGen, OpenHands, Harbor, MCP |
-| **NLP & Computer Vision** | BERT, FinBERT, DistilBERT, Transformers, YOLO, OpenCV, Grounding DINO, SAM, CLIP, vLLM, OCR, TF-IDF |
-| **Voice AI & Real-Time** | LiveKit, ElevenLabs, Twilio, ASR, TTS, WebRTC, Amazon Connect, WebSockets, Streaming Pipelines |
-| **Cloud, Inference & DevOps** | AWS (SageMaker, Lambda, EC2, S3, ECR, Bedrock), GCP, Azure AI Foundry, FastAPI, Next.js, React, Docker, ONNX, TensorRT, Apache Kafka, Apache Spark, GitHub Actions CI/CD |
-| **Databases & Vector Search** | Qdrant, OpenSearch, PostgreSQL, MongoDB, Elasticsearch, Redis, Firebase |
+`Python` `Docker` `Agent evaluation`
 
----
+</td>
+<td width="50%" valign="top">
 
-### Open-Source Contributions
+<a href="https://github.com/Aman4563/said-and-heard"><picture><source media="(prefers-color-scheme: dark)" srcset="images/said-and-heard-dark.svg"><img src="images/said-and-heard-light.svg" alt="Four models compared with two simple counts: none beat the answer's length by the goal of 0.10"></picture></a>
+
+**[said-and-heard](https://github.com/Aman4563/said-and-heard)**: can a small model mark a short exam answer point by
+point? The goals were published before the tuned models were tested. None of the four models reached them, and the
+result is published in full.
+
+`PyTorch` `NLI` `Statistics`
+
+</td>
+</tr>
+</table>
+
+Also: **[verbatim-sms](https://github.com/Aman4563/verbatim-sms)** tests how well existing tools read Indian bank and
+UPI messages. The best one gets 68% of 315 invented messages fully right. No person has checked the labels yet, so the
+scores may change.
+
+## Merged into other people's projects
 
 <!-- OSS-CONTRIBUTIONS:START -->
 **17 merged pull requests across 12 open-source projects.**
@@ -94,20 +93,40 @@ MCP, Python and TypeScript.
 | [ekzhu/datasketch](https://github.com/ekzhu/datasketch) | [Keep LSH Forest keys hidden until index() runs](https://github.com/ekzhu/datasketch/pull/452) | 2026-12-21 |
 <!-- OSS-CONTRIBUTIONS:END -->
 
----
+## What I work on
 
-### Experience
+- **LLM evaluation and benchmarking:** custom harnesses that score reasoning, planning and tool use on long-horizon
+  tasks by Pass@K, accuracy, latency and cost per call. Sweeps over temperature, sampling and reasoning effort found
+  setups that cut API cost by **30% at the same accuracy**.
+- **Long-horizon agent benchmarks:** multi-issue software-engineering tasks from real merged pull requests, with
+  reproducible Docker environments, graded tests and recorded agent trajectories, scored on outcome, process and
+  hard-check gates.
+- **RL environments and verifiers (RLVR):** continuous rewards, and graders hardened against reward hacking with hidden
+  tests and sandboxed execution. RLHF rubrics for instruction following, truthfulness and completeness.
+- **Agent engineering:** multi-agent pipelines with planners, adversarial verifiers and cited evidence, MCP servers, and
+  analysis of how multi-step workflows fail.
+- **Voice and conversational AI:** voice and SMS agents on ElevenLabs and Twilio, grounded with embeddings and vector
+  search, with documents on S3 and deployed on EC2.
+- **Infrastructure and cost:** contributed to an automated evaluation workflow that cut manual effort by **98%**, cut
+  Docker image build times by **more than 50%**, and ran reproducible evaluations on AWS (S3, EC2, ECR) and Azure.
+- **Image to 3D:** a pipeline with image processing, pose estimation and 3D reconstruction (TensorFlow, OpenCV,
+  TripoSR) that improved reconstruction accuracy by **25%**.
 
-**Ethara AI** (Green Rider Technology LLP), Feb 2024 to present
+| | |
+|---|---|
+| **AI Research Engineer**, Ethara AI (Green Rider Technology LLP) | April 2025 to present |
+| **Software Engineer, AI/ML**, Ethara AI (Green Rider Technology LLP) | February 2024 to March 2025 |
+| **B.Tech, Computer Science and Engineering**, Medi-Caps University, Indore. CGPA 8.97 of 10 | 2020 to 2024 |
+| **AWS Academy Graduate**: Cloud Foundations and Cloud Architecting | May and July 2023 |
 
-- **AI Research Engineer** (Apr 2025 to present): evaluation pipelines and harnesses for frontier models,
-  long-horizon SWE benchmarks from merged PRs, RLVR environments and verifiers, Pass@K and cost-performance
-  analysis, and turning recent research papers into evaluation-harness designs.
-- **Software Engineer, AI/ML** (Feb 2024 to Mar 2025): reproducible Python evaluation frameworks on AWS,
-  failure-mode analysis of agentic workflows, ElevenLabs and Twilio voice/SMS agents, Odoo backend services,
-  and prompt strategies (few-shot, chain-of-thought, RAG) that improved accuracy and cut token usage.
+## Technical stack
 
-### Education & Certifications
-
-- **B.Tech, Computer Science & Engineering**, Medi-Caps University, Indore (2020 to 2024), CGPA 8.97/10
-- **AWS Academy Graduate**: Cloud Foundations (May 2023) and Cloud Architecting (Jul 2023)
+| Domain | Technologies |
+|---|---|
+| **Languages** | Python, TypeScript, JavaScript, C++, SQL, Bash |
+| **AI / ML & Deep Learning** | PyTorch, TensorFlow, Keras, scikit-learn, XGBoost, LightGBM, Prophet, ARIMA, Holt-Winters, PySpark, NumPy, Pandas |
+| **LLM Training, Evaluation & Agents** | LoRA/QLoRA, PEFT, TRL, GRPO, DPO, RLHF, RLVR, Pass@K evals, LangGraph, LangChain, LangSmith, LiteLLM, RAG, CrewAI, AutoGen, OpenHands, Harbor, MCP |
+| **NLP & Computer Vision** | BERT, FinBERT, DistilBERT, Transformers, YOLO, OpenCV, Grounding DINO, SAM, CLIP, vLLM, OCR, TF-IDF |
+| **Voice AI & Real-Time** | LiveKit, ElevenLabs, Twilio, ASR, TTS, WebRTC, Amazon Connect, WebSockets, Streaming Pipelines |
+| **Cloud, Inference & DevOps** | AWS (SageMaker, Lambda, EC2, S3, ECR, Bedrock), GCP, Azure AI Foundry, FastAPI, Next.js, React, Docker, ONNX, TensorRT, Apache Kafka, Apache Spark, GitHub Actions CI/CD |
+| **Databases & Vector Search** | Qdrant, OpenSearch, PostgreSQL, MongoDB, Elasticsearch, Redis, Firebase |

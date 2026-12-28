@@ -73,10 +73,11 @@ MCP, Python and TypeScript.
 ### Open-Source Contributions
 
 <!-- OSS-CONTRIBUTIONS:START -->
-**15 merged pull requests across 10 open-source projects.**
+**16 merged pull requests across 11 open-source projects.**
 
 | Project | Pull request | Merged |
 |---|---|---|
+| [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | [fix(syncer): keep an RSS item's own title, link and description](https://github.com/infiniflow/ragflow/pull/24238) | 2026-12-28 |
 | [grpc-ecosystem/grpc-gateway](https://github.com/grpc-ecosystem/grpc-gateway) | [fix(openapiv2): don't require the replaced fields of google.protobuf.Any](https://github.com/grpc-ecosystem/grpc-gateway/pull/7907) | 2026-12-25 |
 | [msoedov/agentic_security](https://github.com/msoedov/agentic_security) | [fix(fuzzer): report a budget stop instead of passing a partial scan](https://github.com/msoedov/agentic_security/pull/567) | 2026-12-24 |
 | [PyCQA/flake8-bugbear](https://github.com/PyCQA/flake8-bugbear) | [B020: apply a lambda's parameters to its body only](https://github.com/PyCQA/flake8-bugbear/pull/765) | 2026-12-23 |
@@ -91,7 +92,6 @@ MCP, Python and TypeScript.
 | [honojs/middleware](https://github.com/honojs/middleware) | [fix(swagger-editor): render array, string and object options as valid JavaScript](https://github.com/honojs/middleware/pull/2355) | 2026-12-22 |
 | [ekzhu/datasketch](https://github.com/ekzhu/datasketch) | [Keep LSH Forest keys hidden until index() runs](https://github.com/ekzhu/datasketch/pull/452) | 2026-12-21 |
 | [msoedov/agentic_security](https://github.com/msoedov/agentic_security) | [fix(ci): compute the failure rate the same way as scan](https://github.com/msoedov/agentic_security/pull/533) | 2026-12-21 |
-| [chunkhound/chunkhound](https://github.com/chunkhound/chunkhound) | [fix(mcp): honor mcp.realtime_indexing=false](https://github.com/chunkhound/chunkhound/pull/707) | 2026-12-21 |
 <!-- OSS-CONTRIBUTIONS:END -->
 
 ---

@@ -72,10 +72,11 @@ scores may change.
 ## Merged into other people's projects
 
 <!-- OSS-CONTRIBUTIONS:START -->
-**17 merged pull requests across 12 open-source projects.**
+**18 merged pull requests across 13 open-source projects.**
 
 | Project | Pull request | Merged |
 |---|---|---|
+| [mark3labs/mcp-go](https://github.com/mark3labs/mcp-go) | [fix(client/transport): apply WithHTTPTimeout in any option order](https://github.com/mark3labs/mcp-go/pull/1655) | 2026-12-28 |
 | [xorbitsai/inference](https://github.com/xorbitsai/inference) | [fix(webui): keep options and the CPU choice in the copied launch command](https://github.com/xorbitsai/inference/pull/6905) | 2026-12-28 |
 | [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | [fix(syncer): keep an RSS item's own title, link and description](https://github.com/infiniflow/ragflow/pull/24238) | 2026-12-28 |
 | [grpc-ecosystem/grpc-gateway](https://github.com/grpc-ecosystem/grpc-gateway) | [fix(openapiv2): don't require the replaced fields of google.protobuf.Any](https://github.com/grpc-ecosystem/grpc-gateway/pull/7907) | 2026-12-25 |
@@ -90,7 +91,6 @@ scores may change.
 | [getkin/kin-openapi](https://github.com/getkin/kin-openapi) | [openapi3filter: decode cookie arrays and objects with the default explode](https://github.com/getkin/kin-openapi/pull/1522) | 2026-12-22 |
 | [chunkhound/chunkhound](https://github.com/chunkhound/chunkhound) | [fix(mcp): read stdio requests larger than 64 KiB on Unix](https://github.com/chunkhound/chunkhound/pull/711) | 2026-12-22 |
 | [honojs/middleware](https://github.com/honojs/middleware) | [fix(swagger-editor): render array, string and object options as valid JavaScript](https://github.com/honojs/middleware/pull/2355) | 2026-12-22 |
-| [ekzhu/datasketch](https://github.com/ekzhu/datasketch) | [Keep LSH Forest keys hidden until index() runs](https://github.com/ekzhu/datasketch/pull/452) | 2026-12-21 |
 <!-- OSS-CONTRIBUTIONS:END -->
 
 ## What I work on

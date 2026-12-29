@@ -72,10 +72,11 @@ scores may change.
 ## Merged into other people's projects
 
 <!-- OSS-CONTRIBUTIONS:START -->
-**23 merged pull requests across 16 open-source projects.**
+**24 merged pull requests across 16 open-source projects.**
 
 | Project | Pull request | Merged |
 |---|---|---|
+| [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | [fix(skills): find the project name from a repository subdirectory](https://github.com/thedotmack/claude-mem/pull/8406) | 2026-12-29 |
 | [grpc-ecosystem/grpc-gateway](https://github.com/grpc-ecosystem/grpc-gateway) | [fix(openapiv3-merge): keep extensions in components](https://github.com/grpc-ecosystem/grpc-gateway/pull/7942) | 2026-12-29 |
 | [fatedier/frp](https://github.com/fatedier/frp) | [fix(ssh): ignore blank lines and comments after the last authorized key](https://github.com/fatedier/frp/pull/5786) | 2026-12-29 |
 | [modelscope/FunASR](https://github.com/modelscope/FunASR) | [fix(text_norm): keep the digits of numbers with leading zeros](https://github.com/modelscope/FunASR/pull/4390) | 2026-12-29 |
@@ -90,7 +91,6 @@ scores may change.
 | [honojs/middleware](https://github.com/honojs/middleware) | [fix(swagger-editor): load the requested version of swagger-editor-dist](https://github.com/honojs/middleware/pull/2354) | 2026-12-23 |
 | [grpc-ecosystem/grpc-gateway](https://github.com/grpc-ecosystem/grpc-gateway) | [fix(openapiv3-merge): reject paths that differ only in parameter names](https://github.com/grpc-ecosystem/grpc-gateway/pull/7890) | 2026-12-23 |
 | [eslint-stylistic/eslint-stylistic](https://github.com/eslint-stylistic/eslint-stylistic) | [fix(type-annotation-spacing): keep parentheses and comments after the colon](https://github.com/eslint-stylistic/eslint-stylistic/pull/1388) | 2026-12-23 |
-| [python-poetry/tomlkit](https://github.com/python-poetry/tomlkit) | [Start a value appended after a trailing array comment on a new line](https://github.com/python-poetry/tomlkit/pull/755) | 2026-12-22 |
 <!-- OSS-CONTRIBUTIONS:END -->
 
 ## What I work on

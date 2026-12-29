@@ -72,10 +72,11 @@ scores may change.
 ## Merged into other people's projects
 
 <!-- OSS-CONTRIBUTIONS:START -->
-**25 merged pull requests across 16 open-source projects.**
+**26 merged pull requests across 17 open-source projects.**
 
 | Project | Pull request | Merged |
 |---|---|---|
+| [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | [fix(subtitle): keep Italian titles such as "Sig." and "Dott." with the name](https://github.com/harry0703/MoneyPrinterTurbo/pull/2051) | 2026-12-29 |
 | [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | [fix(document): apply metadata_condition when listing documents](https://github.com/infiniflow/ragflow/pull/24354) | 2026-12-29 |
 | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | [fix(skills): find the project name from a repository subdirectory](https://github.com/thedotmack/claude-mem/pull/8406) | 2026-12-29 |
 | [grpc-ecosystem/grpc-gateway](https://github.com/grpc-ecosystem/grpc-gateway) | [fix(openapiv3-merge): keep extensions in components](https://github.com/grpc-ecosystem/grpc-gateway/pull/7942) | 2026-12-29 |
@@ -90,7 +91,6 @@ scores may change.
 | [msoedov/agentic_security](https://github.com/msoedov/agentic_security) | [fix(fuzzer): report a budget stop instead of passing a partial scan](https://github.com/msoedov/agentic_security/pull/567) | 2026-12-24 |
 | [PyCQA/flake8-bugbear](https://github.com/PyCQA/flake8-bugbear) | [B020: apply a lambda's parameters to its body only](https://github.com/PyCQA/flake8-bugbear/pull/765) | 2026-12-23 |
 | [honojs/middleware](https://github.com/honojs/middleware) | [fix(swagger-editor): load the requested version of swagger-editor-dist](https://github.com/honojs/middleware/pull/2354) | 2026-12-23 |
-| [grpc-ecosystem/grpc-gateway](https://github.com/grpc-ecosystem/grpc-gateway) | [fix(openapiv3-merge): reject paths that differ only in parameter names](https://github.com/grpc-ecosystem/grpc-gateway/pull/7890) | 2026-12-23 |
 <!-- OSS-CONTRIBUTIONS:END -->
 
 ## What I work on

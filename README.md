@@ -72,10 +72,12 @@ scores may change.
 ## Merged into other people's projects
 
 <!-- OSS-CONTRIBUTIONS:START -->
-**19 merged pull requests across 14 open-source projects.**
+**21 merged pull requests across 15 open-source projects.**
 
 | Project | Pull request | Merged |
 |---|---|---|
+| [modelscope/FunASR](https://github.com/modelscope/FunASR) | [fix(text_norm): keep the digits of numbers with leading zeros](https://github.com/modelscope/FunASR/pull/4390) | 2026-12-29 |
+| [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | [fix(timeline): keep a prompt with line breaks on its one quoted line](https://github.com/thedotmack/claude-mem/pull/8376) | 2026-12-29 |
 | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | [fix(cost-report): count a reply's completed usage, not its first record](https://github.com/thedotmack/claude-mem/pull/8368) | 2026-12-29 |
 | [mark3labs/mcp-go](https://github.com/mark3labs/mcp-go) | [fix(client/transport): apply WithHTTPTimeout in any option order](https://github.com/mark3labs/mcp-go/pull/1655) | 2026-12-28 |
 | [xorbitsai/inference](https://github.com/xorbitsai/inference) | [fix(webui): keep options and the CPU choice in the copied launch command](https://github.com/xorbitsai/inference/pull/6905) | 2026-12-28 |
@@ -89,8 +91,6 @@ scores may change.
 | [python-poetry/tomlkit](https://github.com/python-poetry/tomlkit) | [Start a value appended after a trailing array comment on a new line](https://github.com/python-poetry/tomlkit/pull/755) | 2026-12-22 |
 | [PyCQA/flake8-bugbear](https://github.com/PyCQA/flake8-bugbear) | [B020: ignore names a comprehension binds in its later for clauses](https://github.com/PyCQA/flake8-bugbear/pull/751) | 2026-12-22 |
 | [python/typeshed](https://github.com/python/typeshed) | [[zipapp] Return None from get_interpreter when there is no shebang](https://github.com/python/typeshed/pull/17301) | 2026-12-22 |
-| [getkin/kin-openapi](https://github.com/getkin/kin-openapi) | [openapi3filter: decode cookie arrays and objects with the default explode](https://github.com/getkin/kin-openapi/pull/1522) | 2026-12-22 |
-| [chunkhound/chunkhound](https://github.com/chunkhound/chunkhound) | [fix(mcp): read stdio requests larger than 64 KiB on Unix](https://github.com/chunkhound/chunkhound/pull/711) | 2026-12-22 |
 <!-- OSS-CONTRIBUTIONS:END -->
 
 ## What I work on

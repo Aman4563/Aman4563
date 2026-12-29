@@ -72,10 +72,12 @@ scores may change.
 ## Merged into other people's projects
 
 <!-- OSS-CONTRIBUTIONS:START -->
-**21 merged pull requests across 15 open-source projects.**
+**23 merged pull requests across 16 open-source projects.**
 
 | Project | Pull request | Merged |
 |---|---|---|
+| [grpc-ecosystem/grpc-gateway](https://github.com/grpc-ecosystem/grpc-gateway) | [fix(openapiv3-merge): keep extensions in components](https://github.com/grpc-ecosystem/grpc-gateway/pull/7942) | 2026-12-29 |
+| [fatedier/frp](https://github.com/fatedier/frp) | [fix(ssh): ignore blank lines and comments after the last authorized key](https://github.com/fatedier/frp/pull/5786) | 2026-12-29 |
 | [modelscope/FunASR](https://github.com/modelscope/FunASR) | [fix(text_norm): keep the digits of numbers with leading zeros](https://github.com/modelscope/FunASR/pull/4390) | 2026-12-29 |
 | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | [fix(timeline): keep a prompt with line breaks on its one quoted line](https://github.com/thedotmack/claude-mem/pull/8376) | 2026-12-29 |
 | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | [fix(cost-report): count a reply's completed usage, not its first record](https://github.com/thedotmack/claude-mem/pull/8368) | 2026-12-29 |
@@ -89,8 +91,6 @@ scores may change.
 | [grpc-ecosystem/grpc-gateway](https://github.com/grpc-ecosystem/grpc-gateway) | [fix(openapiv3-merge): reject paths that differ only in parameter names](https://github.com/grpc-ecosystem/grpc-gateway/pull/7890) | 2026-12-23 |
 | [eslint-stylistic/eslint-stylistic](https://github.com/eslint-stylistic/eslint-stylistic) | [fix(type-annotation-spacing): keep parentheses and comments after the colon](https://github.com/eslint-stylistic/eslint-stylistic/pull/1388) | 2026-12-23 |
 | [python-poetry/tomlkit](https://github.com/python-poetry/tomlkit) | [Start a value appended after a trailing array comment on a new line](https://github.com/python-poetry/tomlkit/pull/755) | 2026-12-22 |
-| [PyCQA/flake8-bugbear](https://github.com/PyCQA/flake8-bugbear) | [B020: ignore names a comprehension binds in its later for clauses](https://github.com/PyCQA/flake8-bugbear/pull/751) | 2026-12-22 |
-| [python/typeshed](https://github.com/python/typeshed) | [[zipapp] Return None from get_interpreter when there is no shebang](https://github.com/python/typeshed/pull/17301) | 2026-12-22 |
 <!-- OSS-CONTRIBUTIONS:END -->
 
 ## What I work on

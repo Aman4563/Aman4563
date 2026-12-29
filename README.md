@@ -16,6 +16,20 @@ below, and so are fixes merged into typeshed, ragflow, grpc-gateway and others.
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+
+<a href="https://graderaudit.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="images/graderaudit-dark.png"><img src="images/graderaudit-light.png" alt="The same trick against two graders: the naive one is fooled and gives full marks, the hardened one holds and gives none"></picture></a>
+
+**[graderaudit](https://github.com/Aman4563/graderaudit)** · **[try it live](https://graderaudit.vercel.app)**: can a
+model get full marks from your grader without doing the job? It sends known reward hacks to a reward function or a
+[Harbor](https://github.com/harbor-framework/harbor) task, shows which ones pass, and says how to fix that. It also checks
+every pull request as a GitHub Action. Of 27,159 sound graders made up to test it, it called none hackable.
+
+`Python` `Docker` `RL environments` `Reward hacking`
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://github.com/Aman4563/finresearch"><img src="images/finresearch.gif" alt="The options strategy builder in finresearch: profit and loss follow as the expiry price moves"></a>
@@ -65,9 +79,9 @@ result is published in full.
 </tr>
 </table>
 
-Also: **[verbatim-sms](https://github.com/Aman4563/verbatim-sms)** tests how well existing tools read Indian bank and
-UPI messages. The best one gets 68% of 315 invented messages fully right. No person has checked the labels yet, so the
-scores may change.
+Also: **[verbatim-sms](https://github.com/Aman4563/verbatim-sms)** · **[try it live](https://verbatim-sms.vercel.app)**
+tests how well existing tools read Indian bank and UPI messages. The best one gets 68% of 315 invented messages fully
+right. No person has checked the labels yet, so the scores may change.
 
 ## Merged into other people's projects
 

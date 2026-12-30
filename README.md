@@ -86,10 +86,11 @@ right. No person has checked the labels yet, so the scores may change.
 ## Merged into other people's projects
 
 <!-- OSS-CONTRIBUTIONS:START -->
-**29 merged pull requests across 18 open-source projects.**
+**30 merged pull requests across 18 open-source projects.**
 
 | Project | Pull request | Merged |
 |---|---|---|
+| [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | [fix(metadata): accept any spelling of the filter logic](https://github.com/infiniflow/ragflow/pull/24429) | 2026-12-30 |
 | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | [fix(privacy): honour CLAUDE_MEM_EXCLUDED_PROJECTS saved as a JSON list](https://github.com/thedotmack/claude-mem/pull/8536) | 2026-12-30 |
 | [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | [fix(webui): open the page when the saved subtitle size is outside the slider](https://github.com/harry0703/MoneyPrinterTurbo/pull/2075) | 2026-12-30 |
 | [gofiber/fiber](https://github.com/gofiber/fiber) | [🐛 bug: read flash messages and old input behind encryptcookie](https://github.com/gofiber/fiber/pull/5231) | 2026-12-29 |
@@ -104,7 +105,6 @@ right. No person has checked the labels yet, so the scores may change.
 | [mark3labs/mcp-go](https://github.com/mark3labs/mcp-go) | [fix(client/transport): apply WithHTTPTimeout in any option order](https://github.com/mark3labs/mcp-go/pull/1655) | 2026-12-28 |
 | [xorbitsai/inference](https://github.com/xorbitsai/inference) | [fix(webui): keep options and the CPU choice in the copied launch command](https://github.com/xorbitsai/inference/pull/6905) | 2026-12-28 |
 | [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | [fix(syncer): keep an RSS item's own title, link and description](https://github.com/infiniflow/ragflow/pull/24238) | 2026-12-28 |
-| [grpc-ecosystem/grpc-gateway](https://github.com/grpc-ecosystem/grpc-gateway) | [fix(openapiv2): don't require the replaced fields of google.protobuf.Any](https://github.com/grpc-ecosystem/grpc-gateway/pull/7907) | 2026-12-25 |
 <!-- OSS-CONTRIBUTIONS:END -->
 
 ## What I work on

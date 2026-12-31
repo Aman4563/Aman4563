@@ -86,11 +86,13 @@ right. No person has checked the labels yet, so the scores may change.
 ## Merged into other people's projects
 
 <!-- OSS-CONTRIBUTIONS:START -->
-**36 merged pull requests across 21 open-source projects.**
+**38 merged pull requests across 21 open-source projects.**
 
 | Project | Pull request | Merged |
 |---|---|---|
 | [Tantrh/sharbh](https://github.com/Tantrh/sharbh) | [fix(srx-agent): report a halted run in the text output of run](https://github.com/Tantrh/sharbh/pull/1705) | 2026-12-31 |
+| [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | [docs: correct the session calls in the platform integration guide](https://github.com/thedotmack/claude-mem/pull/8636) | 2026-12-31 |
+| [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | [fix(timeline): show the same token estimate as search](https://github.com/thedotmack/claude-mem/pull/8635) | 2026-12-31 |
 | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | [refactor(my-work): give a rule's scope tier and setter one definition](https://github.com/thedotmack/claude-mem/pull/8569) | 2026-12-31 |
 | [HKUDS/RAG-Anything](https://github.com/HKUDS/RAG-Anything) | [fix(processor): keep captions of code, audio and video in their chunks](https://github.com/HKUDS/RAG-Anything/pull/630) | 2026-12-31 |
 | [Tantrh/sharbh](https://github.com/Tantrh/sharbh) | [fix(srx-agent): send flat function tools to the Responses API](https://github.com/Tantrh/sharbh/pull/1608) | 2026-12-30 |
@@ -103,8 +105,6 @@ right. No person has checked the labels yet, so the scores may change.
 | [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | [fix(subtitle): keep Italian titles such as "Sig." and "Dott." with the name](https://github.com/harry0703/MoneyPrinterTurbo/pull/2051) | 2026-12-29 |
 | [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | [fix(document): apply metadata_condition when listing documents](https://github.com/infiniflow/ragflow/pull/24354) | 2026-12-29 |
 | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | [fix(skills): find the project name from a repository subdirectory](https://github.com/thedotmack/claude-mem/pull/8406) | 2026-12-29 |
-| [grpc-ecosystem/grpc-gateway](https://github.com/grpc-ecosystem/grpc-gateway) | [fix(openapiv3-merge): keep extensions in components](https://github.com/grpc-ecosystem/grpc-gateway/pull/7942) | 2026-12-29 |
-| [fatedier/frp](https://github.com/fatedier/frp) | [fix(ssh): ignore blank lines and comments after the last authorized key](https://github.com/fatedier/frp/pull/5786) | 2026-12-29 |
 <!-- OSS-CONTRIBUTIONS:END -->
 
 ## What I work on

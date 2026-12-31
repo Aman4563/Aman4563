@@ -86,10 +86,16 @@ right. No person has checked the labels yet, so the scores may change.
 ## Merged into other people's projects
 
 <!-- OSS-CONTRIBUTIONS:START -->
-**30 merged pull requests across 18 open-source projects.**
+**36 merged pull requests across 21 open-source projects.**
 
 | Project | Pull request | Merged |
 |---|---|---|
+| [Tantrh/sharbh](https://github.com/Tantrh/sharbh) | [fix(srx-agent): report a halted run in the text output of run](https://github.com/Tantrh/sharbh/pull/1705) | 2026-12-31 |
+| [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | [refactor(my-work): give a rule's scope tier and setter one definition](https://github.com/thedotmack/claude-mem/pull/8569) | 2026-12-31 |
+| [HKUDS/RAG-Anything](https://github.com/HKUDS/RAG-Anything) | [fix(processor): keep captions of code, audio and video in their chunks](https://github.com/HKUDS/RAG-Anything/pull/630) | 2026-12-31 |
+| [Tantrh/sharbh](https://github.com/Tantrh/sharbh) | [fix(srx-agent): send flat function tools to the Responses API](https://github.com/Tantrh/sharbh/pull/1608) | 2026-12-30 |
+| [promptfoo/promptfoo](https://github.com/promptfoo/promptfoo) | [fix(eval): keep error messages in CLI CSV exports](https://github.com/promptfoo/promptfoo/pull/13556) | 2026-12-30 |
+| [gofiber/fiber](https://github.com/gofiber/fiber) | [⚡ perf: reuse the memory of the flash cookie's copy](https://github.com/gofiber/fiber/pull/5288) | 2026-12-30 |
 | [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | [fix(metadata): accept any spelling of the filter logic](https://github.com/infiniflow/ragflow/pull/24429) | 2026-12-30 |
 | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | [fix(privacy): honour CLAUDE_MEM_EXCLUDED_PROJECTS saved as a JSON list](https://github.com/thedotmack/claude-mem/pull/8536) | 2026-12-30 |
 | [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | [fix(webui): open the page when the saved subtitle size is outside the slider](https://github.com/harry0703/MoneyPrinterTurbo/pull/2075) | 2026-12-30 |
@@ -99,12 +105,6 @@ right. No person has checked the labels yet, so the scores may change.
 | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | [fix(skills): find the project name from a repository subdirectory](https://github.com/thedotmack/claude-mem/pull/8406) | 2026-12-29 |
 | [grpc-ecosystem/grpc-gateway](https://github.com/grpc-ecosystem/grpc-gateway) | [fix(openapiv3-merge): keep extensions in components](https://github.com/grpc-ecosystem/grpc-gateway/pull/7942) | 2026-12-29 |
 | [fatedier/frp](https://github.com/fatedier/frp) | [fix(ssh): ignore blank lines and comments after the last authorized key](https://github.com/fatedier/frp/pull/5786) | 2026-12-29 |
-| [modelscope/FunASR](https://github.com/modelscope/FunASR) | [fix(text_norm): keep the digits of numbers with leading zeros](https://github.com/modelscope/FunASR/pull/4390) | 2026-12-29 |
-| [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | [fix(timeline): keep a prompt with line breaks on its one quoted line](https://github.com/thedotmack/claude-mem/pull/8376) | 2026-12-29 |
-| [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | [fix(cost-report): count a reply's completed usage, not its first record](https://github.com/thedotmack/claude-mem/pull/8368) | 2026-12-29 |
-| [mark3labs/mcp-go](https://github.com/mark3labs/mcp-go) | [fix(client/transport): apply WithHTTPTimeout in any option order](https://github.com/mark3labs/mcp-go/pull/1655) | 2026-12-28 |
-| [xorbitsai/inference](https://github.com/xorbitsai/inference) | [fix(webui): keep options and the CPU choice in the copied launch command](https://github.com/xorbitsai/inference/pull/6905) | 2026-12-28 |
-| [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | [fix(syncer): keep an RSS item's own title, link and description](https://github.com/infiniflow/ragflow/pull/24238) | 2026-12-28 |
 <!-- OSS-CONTRIBUTIONS:END -->
 
 ## What I work on

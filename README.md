@@ -86,11 +86,13 @@ right. No person has checked the labels yet, so the scores may change.
 ## Merged into other people's projects
 
 <!-- OSS-CONTRIBUTIONS:START -->
-**42 merged pull requests across 22 open-source projects.**
+**44 merged pull requests across 23 open-source projects.**
 
 | Project | Pull request | Merged |
 |---|---|---|
 | [Tantrh/sharbh](https://github.com/Tantrh/sharbh) | [fix(srx): keep a favorite page name that contains a comma](https://github.com/Tantrh/sharbh/pull/1852) | 2026-12-31 |
+| [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | [docs: correct the endpoints on the worker service page](https://github.com/thedotmack/claude-mem/pull/8755) | 2026-12-31 |
+| [stablyai/orca](https://github.com/stablyai/orca) | [fix(codex): keep config.toml valid when an inline table spans lines](https://github.com/stablyai/orca/pull/99482) | 2026-12-31 |
 | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | [docs: correct the data models and search examples](https://github.com/thedotmack/claude-mem/pull/8685) | 2026-12-31 |
 | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | [docs: correct the session calls and tables in the hooks page](https://github.com/thedotmack/claude-mem/pull/8684) | 2026-12-31 |
 | [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | [fix(api): put Ollama tool results on the call they belong to](https://github.com/cheaper-inference/OmniRoute/pull/25165) | 2026-12-31 |
@@ -103,8 +105,6 @@ right. No person has checked the labels yet, so the scores may change.
 | [promptfoo/promptfoo](https://github.com/promptfoo/promptfoo) | [fix(eval): keep error messages in CLI CSV exports](https://github.com/promptfoo/promptfoo/pull/13556) | 2026-12-30 |
 | [gofiber/fiber](https://github.com/gofiber/fiber) | [⚡ perf: reuse the memory of the flash cookie's copy](https://github.com/gofiber/fiber/pull/5288) | 2026-12-30 |
 | [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | [fix(metadata): accept any spelling of the filter logic](https://github.com/infiniflow/ragflow/pull/24429) | 2026-12-30 |
-| [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | [fix(privacy): honour CLAUDE_MEM_EXCLUDED_PROJECTS saved as a JSON list](https://github.com/thedotmack/claude-mem/pull/8536) | 2026-12-30 |
-| [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | [fix(webui): open the page when the saved subtitle size is outside the slider](https://github.com/harry0703/MoneyPrinterTurbo/pull/2075) | 2026-12-30 |
 <!-- OSS-CONTRIBUTIONS:END -->
 
 ## What I work on

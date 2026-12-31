@@ -86,11 +86,12 @@ right. No person has checked the labels yet, so the scores may change.
 ## Merged into other people's projects
 
 <!-- OSS-CONTRIBUTIONS:START -->
-**46 merged pull requests across 24 open-source projects.**
+**47 merged pull requests across 24 open-source projects.**
 
 | Project | Pull request | Merged |
 |---|---|---|
 | [Tantrh/sharbh](https://github.com/Tantrh/sharbh) | [fix(srxd): keep a favorite with a comma when the user deletes a page](https://github.com/Tantrh/sharbh/pull/1922) | 2027-01-01 |
+| [stablyai/orca](https://github.com/stablyai/orca) | [fix(codex): keep /config settings saved in an Orca-managed account](https://github.com/stablyai/orca/pull/99932) | 2026-12-31 |
 | [Tantrh/sharbh](https://github.com/Tantrh/sharbh) | [fix(srx): keep a favorite page name that contains a comma](https://github.com/Tantrh/sharbh/pull/1852) | 2026-12-31 |
 | [ruvnet/ruflo](https://github.com/ruvnet/ruflo) | [fix(performance): print only the requested document for metrics and benchmark](https://github.com/ruvnet/ruflo/pull/5593) | 2026-12-31 |
 | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | [docs: correct the endpoints on the worker service page](https://github.com/thedotmack/claude-mem/pull/8755) | 2026-12-31 |
@@ -104,7 +105,6 @@ right. No person has checked the labels yet, so the scores may change.
 | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | [refactor(my-work): give a rule's scope tier and setter one definition](https://github.com/thedotmack/claude-mem/pull/8569) | 2026-12-31 |
 | [HKUDS/RAG-Anything](https://github.com/HKUDS/RAG-Anything) | [fix(processor): keep captions of code, audio and video in their chunks](https://github.com/HKUDS/RAG-Anything/pull/630) | 2026-12-31 |
 | [Tantrh/sharbh](https://github.com/Tantrh/sharbh) | [fix(srx-agent): send flat function tools to the Responses API](https://github.com/Tantrh/sharbh/pull/1608) | 2026-12-30 |
-| [promptfoo/promptfoo](https://github.com/promptfoo/promptfoo) | [fix(eval): keep error messages in CLI CSV exports](https://github.com/promptfoo/promptfoo/pull/13556) | 2026-12-30 |
 <!-- OSS-CONTRIBUTIONS:END -->
 
 ## What I work on

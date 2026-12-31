@@ -86,11 +86,13 @@ right. No person has checked the labels yet, so the scores may change.
 ## Merged into other people's projects
 
 <!-- OSS-CONTRIBUTIONS:START -->
-**44 merged pull requests across 23 open-source projects.**
+**46 merged pull requests across 24 open-source projects.**
 
 | Project | Pull request | Merged |
 |---|---|---|
+| [Tantrh/sharbh](https://github.com/Tantrh/sharbh) | [fix(srxd): keep a favorite with a comma when the user deletes a page](https://github.com/Tantrh/sharbh/pull/1922) | 2027-01-01 |
 | [Tantrh/sharbh](https://github.com/Tantrh/sharbh) | [fix(srx): keep a favorite page name that contains a comma](https://github.com/Tantrh/sharbh/pull/1852) | 2026-12-31 |
+| [ruvnet/ruflo](https://github.com/ruvnet/ruflo) | [fix(performance): print only the requested document for metrics and benchmark](https://github.com/ruvnet/ruflo/pull/5593) | 2026-12-31 |
 | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | [docs: correct the endpoints on the worker service page](https://github.com/thedotmack/claude-mem/pull/8755) | 2026-12-31 |
 | [stablyai/orca](https://github.com/stablyai/orca) | [fix(codex): keep config.toml valid when an inline table spans lines](https://github.com/stablyai/orca/pull/99482) | 2026-12-31 |
 | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | [docs: correct the data models and search examples](https://github.com/thedotmack/claude-mem/pull/8685) | 2026-12-31 |
@@ -103,8 +105,6 @@ right. No person has checked the labels yet, so the scores may change.
 | [HKUDS/RAG-Anything](https://github.com/HKUDS/RAG-Anything) | [fix(processor): keep captions of code, audio and video in their chunks](https://github.com/HKUDS/RAG-Anything/pull/630) | 2026-12-31 |
 | [Tantrh/sharbh](https://github.com/Tantrh/sharbh) | [fix(srx-agent): send flat function tools to the Responses API](https://github.com/Tantrh/sharbh/pull/1608) | 2026-12-30 |
 | [promptfoo/promptfoo](https://github.com/promptfoo/promptfoo) | [fix(eval): keep error messages in CLI CSV exports](https://github.com/promptfoo/promptfoo/pull/13556) | 2026-12-30 |
-| [gofiber/fiber](https://github.com/gofiber/fiber) | [⚡ perf: reuse the memory of the flash cookie's copy](https://github.com/gofiber/fiber/pull/5288) | 2026-12-30 |
-| [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | [fix(metadata): accept any spelling of the filter logic](https://github.com/infiniflow/ragflow/pull/24429) | 2026-12-30 |
 <!-- OSS-CONTRIBUTIONS:END -->
 
 ## What I work on

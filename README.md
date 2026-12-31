@@ -86,11 +86,13 @@ right. No person has checked the labels yet, so the scores may change.
 ## Merged into other people's projects
 
 <!-- OSS-CONTRIBUTIONS:START -->
-**40 merged pull requests across 22 open-source projects.**
+**42 merged pull requests across 22 open-source projects.**
 
 | Project | Pull request | Merged |
 |---|---|---|
 | [Tantrh/sharbh](https://github.com/Tantrh/sharbh) | [fix(srx): keep a favorite page name that contains a comma](https://github.com/Tantrh/sharbh/pull/1852) | 2026-12-31 |
+| [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | [docs: correct the data models and search examples](https://github.com/thedotmack/claude-mem/pull/8685) | 2026-12-31 |
+| [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | [docs: correct the session calls and tables in the hooks page](https://github.com/thedotmack/claude-mem/pull/8684) | 2026-12-31 |
 | [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | [fix(api): put Ollama tool results on the call they belong to](https://github.com/cheaper-inference/OmniRoute/pull/25165) | 2026-12-31 |
 | [Tantrh/sharbh](https://github.com/Tantrh/sharbh) | [fix(srx-agent): report a halted run in the text output of run](https://github.com/Tantrh/sharbh/pull/1705) | 2026-12-31 |
 | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | [docs: correct the session calls in the platform integration guide](https://github.com/thedotmack/claude-mem/pull/8636) | 2026-12-31 |
@@ -103,8 +105,6 @@ right. No person has checked the labels yet, so the scores may change.
 | [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | [fix(metadata): accept any spelling of the filter logic](https://github.com/infiniflow/ragflow/pull/24429) | 2026-12-30 |
 | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | [fix(privacy): honour CLAUDE_MEM_EXCLUDED_PROJECTS saved as a JSON list](https://github.com/thedotmack/claude-mem/pull/8536) | 2026-12-30 |
 | [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | [fix(webui): open the page when the saved subtitle size is outside the slider](https://github.com/harry0703/MoneyPrinterTurbo/pull/2075) | 2026-12-30 |
-| [gofiber/fiber](https://github.com/gofiber/fiber) | [🐛 bug: read flash messages and old input behind encryptcookie](https://github.com/gofiber/fiber/pull/5231) | 2026-12-29 |
-| [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | [fix(subtitle): keep Italian titles such as "Sig." and "Dott." with the name](https://github.com/harry0703/MoneyPrinterTurbo/pull/2051) | 2026-12-29 |
 <!-- OSS-CONTRIBUTIONS:END -->
 
 ## What I work on

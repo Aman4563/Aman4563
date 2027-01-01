@@ -86,10 +86,12 @@ right. No person has checked the labels yet, so the scores may change.
 ## Merged into other people's projects
 
 <!-- OSS-CONTRIBUTIONS:START -->
-**49 merged pull requests across 25 open-source projects.**
+**51 merged pull requests across 25 open-source projects.**
 
 | Project | Pull request | Merged |
 |---|---|---|
+| [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | [fix(api): read the thinking of Ollama chat history as reasoning_content](https://github.com/cheaper-inference/OmniRoute/pull/25214) | 2027-01-01 |
+| [stablyai/orca](https://github.com/stablyai/orca) | [fix(terminal-links): open Robot Framework errors at their printed line](https://github.com/stablyai/orca/pull/100966) | 2027-01-01 |
 | [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) | [feat(providers): add PeopleAdmin provider](https://github.com/career-ops-hq/career-ops/pull/10697) | 2027-01-01 |
 | [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | [fix(webui): keep saved publish platforms the page does not list](https://github.com/harry0703/MoneyPrinterTurbo/pull/2093) | 2027-01-01 |
 | [Tantrh/sharbh](https://github.com/Tantrh/sharbh) | [fix(srxd): keep a favorite with a comma when the user deletes a page](https://github.com/Tantrh/sharbh/pull/1922) | 2027-01-01 |
@@ -103,8 +105,6 @@ right. No person has checked the labels yet, so the scores may change.
 | [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | [fix(api): put Ollama tool results on the call they belong to](https://github.com/cheaper-inference/OmniRoute/pull/25165) | 2026-12-31 |
 | [Tantrh/sharbh](https://github.com/Tantrh/sharbh) | [fix(srx-agent): report a halted run in the text output of run](https://github.com/Tantrh/sharbh/pull/1705) | 2026-12-31 |
 | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | [docs: correct the session calls in the platform integration guide](https://github.com/thedotmack/claude-mem/pull/8636) | 2026-12-31 |
-| [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | [fix(timeline): show the same token estimate as search](https://github.com/thedotmack/claude-mem/pull/8635) | 2026-12-31 |
-| [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | [refactor(my-work): give a rule's scope tier and setter one definition](https://github.com/thedotmack/claude-mem/pull/8569) | 2026-12-31 |
 <!-- OSS-CONTRIBUTIONS:END -->
 
 ## What I work on

@@ -86,10 +86,11 @@ right. No person has checked the labels yet, so the scores may change.
 ## Merged into other people's projects
 
 <!-- OSS-CONTRIBUTIONS:START -->
-**47 merged pull requests across 24 open-source projects.**
+**48 merged pull requests across 24 open-source projects.**
 
 | Project | Pull request | Merged |
 |---|---|---|
+| [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | [fix(webui): keep saved publish platforms the page does not list](https://github.com/harry0703/MoneyPrinterTurbo/pull/2093) | 2027-01-01 |
 | [Tantrh/sharbh](https://github.com/Tantrh/sharbh) | [fix(srxd): keep a favorite with a comma when the user deletes a page](https://github.com/Tantrh/sharbh/pull/1922) | 2027-01-01 |
 | [stablyai/orca](https://github.com/stablyai/orca) | [fix(codex): keep /config settings saved in an Orca-managed account](https://github.com/stablyai/orca/pull/99932) | 2026-12-31 |
 | [Tantrh/sharbh](https://github.com/Tantrh/sharbh) | [fix(srx): keep a favorite page name that contains a comma](https://github.com/Tantrh/sharbh/pull/1852) | 2026-12-31 |
@@ -104,7 +105,6 @@ right. No person has checked the labels yet, so the scores may change.
 | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | [fix(timeline): show the same token estimate as search](https://github.com/thedotmack/claude-mem/pull/8635) | 2026-12-31 |
 | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | [refactor(my-work): give a rule's scope tier and setter one definition](https://github.com/thedotmack/claude-mem/pull/8569) | 2026-12-31 |
 | [HKUDS/RAG-Anything](https://github.com/HKUDS/RAG-Anything) | [fix(processor): keep captions of code, audio and video in their chunks](https://github.com/HKUDS/RAG-Anything/pull/630) | 2026-12-31 |
-| [Tantrh/sharbh](https://github.com/Tantrh/sharbh) | [fix(srx-agent): send flat function tools to the Responses API](https://github.com/Tantrh/sharbh/pull/1608) | 2026-12-30 |
 <!-- OSS-CONTRIBUTIONS:END -->
 
 ## What I work on

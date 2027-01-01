@@ -86,25 +86,44 @@ right. No person has checked the labels yet, so the scores may change.
 ## Merged into other people's projects
 
 <!-- OSS-CONTRIBUTIONS:START -->
-**52 merged pull requests across 25 open-source projects.**
+**53 merged pull requests across 25 open-source projects**, the largest projects first.
 
-| Project | Pull request | Merged |
-|---|---|---|
-| [ruvnet/ruflo](https://github.com/ruvnet/ruflo) | [fix(hooks): print only the document for --format json](https://github.com/ruvnet/ruflo/pull/5644) | 2027-01-01 |
-| [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | [fix(api): read the thinking of Ollama chat history as reasoning_content](https://github.com/cheaper-inference/OmniRoute/pull/25214) | 2027-01-01 |
-| [stablyai/orca](https://github.com/stablyai/orca) | [fix(terminal-links): open Robot Framework errors at their printed line](https://github.com/stablyai/orca/pull/100966) | 2027-01-01 |
-| [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) | [feat(providers): add PeopleAdmin provider](https://github.com/career-ops-hq/career-ops/pull/10697) | 2027-01-01 |
-| [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | [fix(webui): keep saved publish platforms the page does not list](https://github.com/harry0703/MoneyPrinterTurbo/pull/2093) | 2027-01-01 |
-| [Tantrh/sharbh](https://github.com/Tantrh/sharbh) | [fix(srxd): keep a favorite with a comma when the user deletes a page](https://github.com/Tantrh/sharbh/pull/1922) | 2027-01-01 |
-| [stablyai/orca](https://github.com/stablyai/orca) | [fix(codex): keep /config settings saved in an Orca-managed account](https://github.com/stablyai/orca/pull/99932) | 2026-12-31 |
-| [Tantrh/sharbh](https://github.com/Tantrh/sharbh) | [fix(srx): keep a favorite page name that contains a comma](https://github.com/Tantrh/sharbh/pull/1852) | 2026-12-31 |
-| [ruvnet/ruflo](https://github.com/ruvnet/ruflo) | [fix(performance): print only the requested document for metrics and benchmark](https://github.com/ruvnet/ruflo/pull/5593) | 2026-12-31 |
-| [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | [docs: correct the endpoints on the worker service page](https://github.com/thedotmack/claude-mem/pull/8755) | 2026-12-31 |
-| [stablyai/orca](https://github.com/stablyai/orca) | [fix(codex): keep config.toml valid when an inline table spans lines](https://github.com/stablyai/orca/pull/99482) | 2026-12-31 |
-| [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | [docs: correct the data models and search examples](https://github.com/thedotmack/claude-mem/pull/8685) | 2026-12-31 |
-| [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | [docs: correct the session calls and tables in the hooks page](https://github.com/thedotmack/claude-mem/pull/8684) | 2026-12-31 |
-| [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | [fix(api): put Ollama tool results on the call they belong to](https://github.com/cheaper-inference/OmniRoute/pull/25165) | 2026-12-31 |
-| [Tantrh/sharbh](https://github.com/Tantrh/sharbh) | [fix(srx-agent): report a halted run in the text output of run](https://github.com/Tantrh/sharbh/pull/1705) | 2026-12-31 |
+| Project | Stars | Merged | Newest one |
+|---|---:|---:|---|
+| [stablyai/orca](https://github.com/stablyai/orca) | 229k | [3](https://github.com/stablyai/orca/pulls?q=is%3Apr+author%3AAman4563) | [fix(terminal-links): open Robot Framework errors at their printed line](https://github.com/stablyai/orca/pull/100966) |
+| [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | 151k | [3](https://github.com/harry0703/MoneyPrinterTurbo/pulls?q=is%3Apr+author%3AAman4563) | [fix(webui): keep saved publish platforms the page does not list](https://github.com/harry0703/MoneyPrinterTurbo/pull/2093) |
+| [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | 124k | [10](https://github.com/thedotmack/claude-mem/pulls?q=is%3Apr+author%3AAman4563) | [docs: correct the endpoints on the worker service page](https://github.com/thedotmack/claude-mem/pull/8755) |
+| [fatedier/frp](https://github.com/fatedier/frp) | 111k | [1](https://github.com/fatedier/frp/pulls?q=is%3Apr+author%3AAman4563) | [fix(ssh): ignore blank lines and comments after the last authorized key](https://github.com/fatedier/frp/pull/5786) |
+| [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | 98k | [2](https://github.com/cheaper-inference/OmniRoute/pulls?q=is%3Apr+author%3AAman4563) | [fix(api): read the thinking of Ollama chat history as reasoning_content](https://github.com/cheaper-inference/OmniRoute/pull/25214) |
+| [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | 97k | [3](https://github.com/infiniflow/ragflow/pulls?q=is%3Apr+author%3AAman4563) | [fix(metadata): accept any spelling of the filter logic](https://github.com/infiniflow/ragflow/pull/24429) |
+| [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) | 92k | [1](https://github.com/career-ops-hq/career-ops/pulls?q=is%3Apr+author%3AAman4563) | [feat(providers): add PeopleAdmin provider](https://github.com/career-ops-hq/career-ops/pull/10697) |
+| [ruvnet/ruflo](https://github.com/ruvnet/ruflo) | 85k | [3](https://github.com/ruvnet/ruflo/pulls?q=is%3Apr+author%3AAman4563) | [fix(hooks): print only the document for --format json](https://github.com/ruvnet/ruflo/pull/5644) |
+| [gofiber/fiber](https://github.com/gofiber/fiber) | 41k | [2](https://github.com/gofiber/fiber/pulls?q=is%3Apr+author%3AAman4563) | [⚡ perf: reuse the memory of the flash cookie's copy](https://github.com/gofiber/fiber/pull/5288) |
+| [promptfoo/promptfoo](https://github.com/promptfoo/promptfoo) | 29k | [1](https://github.com/promptfoo/promptfoo/pulls?q=is%3Apr+author%3AAman4563) | [fix(eval): keep error messages in CLI CSV exports](https://github.com/promptfoo/promptfoo/pull/13556) |
+| [HKUDS/RAG-Anything](https://github.com/HKUDS/RAG-Anything) | 25k | [1](https://github.com/HKUDS/RAG-Anything/pulls?q=is%3Apr+author%3AAman4563) | [fix(processor): keep captions of code, audio and video in their chunks](https://github.com/HKUDS/RAG-Anything/pull/630) |
+| [modelscope/FunASR](https://github.com/modelscope/FunASR) | 21k | [1](https://github.com/modelscope/FunASR/pulls?q=is%3Apr+author%3AAman4563) | [fix(text_norm): keep the digits of numbers with leading zeros](https://github.com/modelscope/FunASR/pull/4390) |
+
+<details><summary>13 more projects</summary>
+
+| Project | Stars | Merged | Newest one |
+|---|---:|---:|---|
+| [grpc-ecosystem/grpc-gateway](https://github.com/grpc-ecosystem/grpc-gateway) | 20k | [3](https://github.com/grpc-ecosystem/grpc-gateway/pulls?q=is%3Apr+author%3AAman4563) | [fix(openapiv3-merge): keep extensions in components](https://github.com/grpc-ecosystem/grpc-gateway/pull/7942) |
+| [xorbitsai/inference](https://github.com/xorbitsai/inference) | 9.8k | [1](https://github.com/xorbitsai/inference/pulls?q=is%3Apr+author%3AAman4563) | [fix(webui): keep options and the CPU choice in the copied launch command](https://github.com/xorbitsai/inference/pull/6905) |
+| [mark3labs/mcp-go](https://github.com/mark3labs/mcp-go) | 9.3k | [1](https://github.com/mark3labs/mcp-go/pulls?q=is%3Apr+author%3AAman4563) | [fix(client/transport): apply WithHTTPTimeout in any option order](https://github.com/mark3labs/mcp-go/pull/1655) |
+| [python/typeshed](https://github.com/python/typeshed) | 5.2k | [1](https://github.com/python/typeshed/pulls?q=is%3Apr+author%3AAman4563) | [[zipapp] Return None from get_interpreter when there is no shebang](https://github.com/python/typeshed/pull/17301) |
+| [getkin/kin-openapi](https://github.com/getkin/kin-openapi) | 3.3k | [1](https://github.com/getkin/kin-openapi/pulls?q=is%3Apr+author%3AAman4563) | [openapi3filter: decode cookie arrays and objects with the default explode](https://github.com/getkin/kin-openapi/pull/1522) |
+| [ekzhu/datasketch](https://github.com/ekzhu/datasketch) | 3.0k | [1](https://github.com/ekzhu/datasketch/pulls?q=is%3Apr+author%3AAman4563) | [Keep LSH Forest keys hidden until index() runs](https://github.com/ekzhu/datasketch/pull/452) |
+| [msoedov/agentic_security](https://github.com/msoedov/agentic_security) | 2.1k | [2](https://github.com/msoedov/agentic_security/pulls?q=is%3Apr+author%3AAman4563) | [fix(fuzzer): report a budget stop instead of passing a partial scan](https://github.com/msoedov/agentic_security/pull/567) |
+| [eslint-stylistic/eslint-stylistic](https://github.com/eslint-stylistic/eslint-stylistic) | 2.0k | [1](https://github.com/eslint-stylistic/eslint-stylistic/pulls?q=is%3Apr+author%3AAman4563) | [fix(type-annotation-spacing): keep parentheses and comments after the colon](https://github.com/eslint-stylistic/eslint-stylistic/pull/1388) |
+| [chunkhound/chunkhound](https://github.com/chunkhound/chunkhound) | 1.5k | [2](https://github.com/chunkhound/chunkhound/pulls?q=is%3Apr+author%3AAman4563) | [fix(mcp): read stdio requests larger than 64 KiB on Unix](https://github.com/chunkhound/chunkhound/pull/711) |
+| [PyCQA/flake8-bugbear](https://github.com/PyCQA/flake8-bugbear) | 1.1k | [2](https://github.com/PyCQA/flake8-bugbear/pulls?q=is%3Apr+author%3AAman4563) | [B020: apply a lambda's parameters to its body only](https://github.com/PyCQA/flake8-bugbear/pull/765) |
+| [honojs/middleware](https://github.com/honojs/middleware) | 1.0k | [2](https://github.com/honojs/middleware/pulls?q=is%3Apr+author%3AAman4563) | [fix(swagger-editor): load the requested version of swagger-editor-dist](https://github.com/honojs/middleware/pull/2354) |
+| [python-poetry/tomlkit](https://github.com/python-poetry/tomlkit) | 879 | [1](https://github.com/python-poetry/tomlkit/pulls?q=is%3Apr+author%3AAman4563) | [Start a value appended after a trailing array comment on a new line](https://github.com/python-poetry/tomlkit/pull/755) |
+| [Tantrh/sharbh](https://github.com/Tantrh/sharbh) | 29 | [4](https://github.com/Tantrh/sharbh/pulls?q=is%3Apr+author%3AAman4563) | [fix(srxd): keep a favorite with a comma when the user deletes a page](https://github.com/Tantrh/sharbh/pull/1922) |
+
+</details>
+
+_Some of these projects land a pull request as their own commit. GitHub then shows it as closed._
 <!-- OSS-CONTRIBUTIONS:END -->
 
 ## What I work on

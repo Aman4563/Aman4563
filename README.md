@@ -86,18 +86,18 @@ right. No person has checked the labels yet, so the scores may change.
 ## Merged into other people's projects
 
 <!-- OSS-CONTRIBUTIONS:START -->
-**53 merged pull requests across 25 open-source projects**, the largest projects first.
+**54 merged pull requests across 25 open-source projects**, the largest projects first.
 
 | Project | Stars | Merged | Newest one |
 |---|---:|---:|---|
-| [stablyai/orca](https://github.com/stablyai/orca) | 229k | [3](https://github.com/stablyai/orca/pulls?q=is%3Apr+author%3AAman4563) | [fix(terminal-links): open Robot Framework errors at their printed line](https://github.com/stablyai/orca/pull/100966) |
+| [stablyai/orca](https://github.com/stablyai/orca) | 230k | [3](https://github.com/stablyai/orca/pulls?q=is%3Apr+author%3AAman4563) | [fix(terminal-links): open Robot Framework errors at their printed line](https://github.com/stablyai/orca/pull/100966) |
 | [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | 151k | [3](https://github.com/harry0703/MoneyPrinterTurbo/pulls?q=is%3Apr+author%3AAman4563) | [fix(webui): keep saved publish platforms the page does not list](https://github.com/harry0703/MoneyPrinterTurbo/pull/2093) |
 | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | 124k | [10](https://github.com/thedotmack/claude-mem/pulls?q=is%3Apr+author%3AAman4563) | [docs: correct the endpoints on the worker service page](https://github.com/thedotmack/claude-mem/pull/8755) |
 | [fatedier/frp](https://github.com/fatedier/frp) | 111k | [1](https://github.com/fatedier/frp/pulls?q=is%3Apr+author%3AAman4563) | [fix(ssh): ignore blank lines and comments after the last authorized key](https://github.com/fatedier/frp/pull/5786) |
-| [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | 98k | [2](https://github.com/cheaper-inference/OmniRoute/pulls?q=is%3Apr+author%3AAman4563) | [fix(api): read the thinking of Ollama chat history as reasoning_content](https://github.com/cheaper-inference/OmniRoute/pull/25214) |
+| [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | 99k | [2](https://github.com/cheaper-inference/OmniRoute/pulls?q=is%3Apr+author%3AAman4563) | [fix(api): read the thinking of Ollama chat history as reasoning_content](https://github.com/cheaper-inference/OmniRoute/pull/25214) |
 | [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | 97k | [3](https://github.com/infiniflow/ragflow/pulls?q=is%3Apr+author%3AAman4563) | [fix(metadata): accept any spelling of the filter logic](https://github.com/infiniflow/ragflow/pull/24429) |
 | [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) | 92k | [1](https://github.com/career-ops-hq/career-ops/pulls?q=is%3Apr+author%3AAman4563) | [feat(providers): add PeopleAdmin provider](https://github.com/career-ops-hq/career-ops/pull/10697) |
-| [ruvnet/ruflo](https://github.com/ruvnet/ruflo) | 85k | [3](https://github.com/ruvnet/ruflo/pulls?q=is%3Apr+author%3AAman4563) | [fix(hooks): print only the document for --format json](https://github.com/ruvnet/ruflo/pull/5644) |
+| [ruvnet/ruflo](https://github.com/ruvnet/ruflo) | 85k | [4](https://github.com/ruvnet/ruflo/pulls?q=is%3Apr+author%3AAman4563) | [fix(task): fail when a task tool refuses, and print only JSON for --format json](https://github.com/ruvnet/ruflo/pull/5719) |
 | [gofiber/fiber](https://github.com/gofiber/fiber) | 41k | [2](https://github.com/gofiber/fiber/pulls?q=is%3Apr+author%3AAman4563) | [⚡ perf: reuse the memory of the flash cookie's copy](https://github.com/gofiber/fiber/pull/5288) |
 | [promptfoo/promptfoo](https://github.com/promptfoo/promptfoo) | 29k | [1](https://github.com/promptfoo/promptfoo/pulls?q=is%3Apr+author%3AAman4563) | [fix(eval): keep error messages in CLI CSV exports](https://github.com/promptfoo/promptfoo/pull/13556) |
 | [HKUDS/RAG-Anything](https://github.com/HKUDS/RAG-Anything) | 25k | [1](https://github.com/HKUDS/RAG-Anything/pulls?q=is%3Apr+author%3AAman4563) | [fix(processor): keep captions of code, audio and video in their chunks](https://github.com/HKUDS/RAG-Anything/pull/630) |
